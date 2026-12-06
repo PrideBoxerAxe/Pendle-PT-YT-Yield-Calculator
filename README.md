@@ -30,4 +30,4 @@ Ready to optimize your Pendle yield strategy? Get the latest version and access 
 👉 **[Download the Latest Release](../../releases)**
 
 Simply grab the build for your operating system from the releases section, use your 7-day trial key to get started, and begin calculating your yields with precision.
-                                                                             
+                                                                              
